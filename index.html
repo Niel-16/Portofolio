@@ -1,0 +1,1515 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammad Daniel Arrifqi — Portofolio, Data & Kredensial</title>
+  <meta name="description" content="Portofolio Mohammad Daniel Arrifqi, Mahasiswa S1 Statistika ITS Surabaya. Berisi CV, pengalaman organisasi, evaluasi kinerja HIMASTA-ITS 2026, skill analisis data, dan arsip 14 sertifikat & dokumen resmi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #060913;
+      --surface: rgba(15, 23, 42, 0.74);
+      --surface-hover: rgba(30, 41, 59, 0.86);
+      --border: rgba(148, 163, 184, 0.14);
+      --border-strong: rgba(56, 189, 248, 0.38);
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --gold: #f59e0b;
+      --emerald: #10b981;
+      --radius: 18px;
+      --shadow: 0 22px 55px rgba(2, 6, 23, 0.58);
+      --max: 1180px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .bg-mesh {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(62rem 40rem at 10% -6%, rgba(56, 189, 248, 0.17), transparent 60%),
+        radial-gradient(50rem 36rem at 90% 6%, rgba(129, 140, 248, 0.16), transparent 60%),
+        radial-gradient(45rem 35rem at 50% 92%, rgba(245, 158, 11, 0.08), transparent 65%),
+        var(--bg);
+    }
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(148, 163, 184, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(148, 163, 184, 0.04) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(ellipse 80% 70% at 50% 20%, #000 30%, transparent 100%);
+    }
+
+    .container { width: min(100% - 2rem, var(--max)); margin-inline: auto; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; cursor: pointer; }
+
+    /* Navbar */
+    .nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      background: rgba(6, 9, 19, 0.78);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+      gap: 1rem;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+    }
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-size: 0.9rem;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #060913;
+      box-shadow: 0 8px 24px rgba(56, 189, 248, 0.35);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .nav-links a {
+      padding: 0.48rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      transition: 0.2s ease;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--text);
+      background: rgba(148, 163, 184, 0.12);
+    }
+    .nav-toggle {
+      display: none;
+      background: rgba(148, 163, 184, 0.1);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.45rem 0.75rem;
+      font-size: 0.88rem;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 5.2rem 0 3.8rem;
+      display: grid;
+      grid-template-columns: 1.22fr 0.78fr;
+      gap: 3rem;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.38rem 0.85rem;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      color: #7dd3fc;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 1.2rem;
+    }
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2);
+    }
+    h1 {
+      margin: 0 0 1.1rem;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(2.35rem, 5vw, 3.85rem);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+    }
+    .grad {
+      background: linear-gradient(120deg, #e0f2fe 0%, var(--accent) 45%, var(--accent-2) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero-sub {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+      max-width: 58ch;
+      margin: 0 0 1.9rem;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.78rem 1.3rem;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid transparent;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #060913;
+      box-shadow: 0 12px 30px rgba(56, 189, 248, 0.28);
+    }
+    .btn-secondary {
+      background: var(--surface);
+      border-color: var(--border);
+      color: var(--text);
+    }
+    .btn-secondary:hover { border-color: var(--border-strong); background: var(--surface-hover); }
+    .btn-wa {
+      background: rgba(16, 185, 129, 0.14);
+      border-color: rgba(16, 185, 129, 0.4);
+      color: #6ee7b7;
+    }
+    .btn-wa:hover { background: rgba(16, 185, 129, 0.22); }
+
+    /* Profile Card */
+    .profile-card {
+      position: relative;
+      background: linear-gradient(160deg, rgba(30, 41, 59, 0.65), rgba(15, 23, 42, 0.88));
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 1.45rem;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .profile-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(280px 180px at 80% 0%, rgba(56, 189, 248, 0.18), transparent 70%);
+      pointer-events: none;
+    }
+    .avatar-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 4.2;
+      border-radius: 18px;
+      overflow: hidden;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      margin-bottom: 1.15rem;
+    }
+    .avatar-box img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+    .avatar-fallback {
+      display: none;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 3.5rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .profile-meta h2 { margin: 0; font-size: 1.15rem; font-weight: 700; }
+    .profile-meta p { margin: 0.2rem 0 0; font-size: 0.86rem; color: var(--text-muted); }
+    .chip-row { display: flex; flex-wrap: wrap; gap: 0.42rem; margin-top: 0.85rem; }
+    .chip {
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 0.28rem 0.65rem;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.1);
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+    }
+    .chip-accent {
+      background: rgba(56, 189, 248, 0.12);
+      border-color: rgba(56, 189, 248, 0.3);
+      color: #bae6fd;
+    }
+
+    /* Stats */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      margin: 0 auto 4rem;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.3rem 1.4rem;
+      transition: 0.25s ease;
+    }
+    .stat-card:hover { border-color: var(--border-strong); transform: translateY(-3px); }
+    .stat-num {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1.1;
+    }
+    .stat-num span { color: var(--accent); }
+    .stat-label { margin-top: 0.35rem; font-size: 0.85rem; color: var(--text-muted); }
+
+    /* Sections */
+    section { padding: 4rem 0; }
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+      flex-wrap: wrap;
+    }
+    .section-kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+    }
+    .section-title {
+      margin: 0;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(1.65rem, 3vw, 2.3rem);
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+    }
+    .section-desc { margin: 0.45rem 0 0; color: var(--text-muted); max-width: 60ch; font-size: 0.95rem; }
+
+    /* Growth highlights */
+    .growth-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.15rem; margin-bottom: 2rem; }
+    .growth-card {
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.92), rgba(30, 41, 59, 0.6));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.45rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .growth-card::after {
+      content: "";
+      position: absolute;
+      width: 140px;
+      height: 140px;
+      right: -40px;
+      top: -40px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(245, 158, 11, 0.16), transparent 70%);
+      pointer-events: none;
+    }
+    .growth-tag {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: #fcd34d;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      padding: 0.24rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.8rem;
+    }
+    .growth-card h3 { margin: 0 0 0.65rem; font-size: 1.12rem; }
+    .progression { display: flex; align-items: center; flex-wrap: wrap; gap: 0.6rem; font-size: 0.88rem; }
+    .prog-step {
+      padding: 0.4rem 0.75rem;
+      border-radius: 10px;
+      background: rgba(148, 163, 184, 0.1);
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+    }
+    .prog-step.up {
+      background: rgba(56, 189, 248, 0.14);
+      border-color: rgba(56, 189, 248, 0.42);
+      color: #e0f2fe;
+      font-weight: 700;
+    }
+    .prog-arrow { color: var(--gold); font-weight: 800; }
+
+    /* Timeline */
+    .timeline { position: relative; display: grid; gap: 1.1rem; padding-left: 1.75rem; }
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 7px;
+      top: 10px;
+      bottom: 10px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--emerald), var(--accent), var(--accent-2), rgba(148, 163, 184, 0.15));
+    }
+    .tl-item {
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.3rem 1.45rem;
+      transition: 0.25s ease;
+    }
+    .tl-item:hover { border-color: var(--border-strong); background: var(--surface-hover); }
+    .tl-item::before {
+      content: "";
+      position: absolute;
+      left: -1.75rem;
+      top: 1.6rem;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: var(--bg);
+      border: 3px solid var(--accent);
+      box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.15);
+    }
+    .tl-item.featured::before { border-color: var(--emerald); box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.2); }
+    .tl-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
+    .tl-role { margin: 0; font-size: 1.08rem; font-weight: 700; }
+    .tl-org { color: #7dd3fc; font-weight: 600; font-size: 0.9rem; margin-top: 0.15rem; }
+    .tl-date {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.28rem 0.7rem;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.1);
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+      white-space: nowrap;
+    }
+    .tl-desc { margin: 0.7rem 0 0.95rem; color: var(--text-muted); font-size: 0.91rem; }
+    .tl-foot { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+    .cert-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.75rem;
+      color: var(--text-dim);
+      background: rgba(2, 6, 23, 0.45);
+      border: 1px solid var(--border);
+      padding: 0.26rem 0.58rem;
+      border-radius: 8px;
+    }
+
+    /* Performance Evaluation Panel */
+    .eval-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+    .eval-card {
+      background: linear-gradient(155deg, rgba(15, 23, 42, 0.92), rgba(30, 41, 59, 0.58));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.55rem;
+    }
+    .eval-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.15rem;
+    }
+    .eval-head h3 { margin: 0; font-size: 1.08rem; }
+    .score-pill {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #6ee7b7;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      padding: 0.28rem 0.75rem;
+      border-radius: 12px;
+    }
+    .bar-list { display: grid; gap: 0.85rem; }
+    .bar-row-top {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      margin-bottom: 0.3rem;
+    }
+    .bar-row-top span:first-child { color: #e2e8f0; font-weight: 600; }
+    .bar-row-top span:last-child { color: #7dd3fc; font-weight: 700; }
+    .bar-track {
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.14);
+      overflow: hidden;
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+    }
+    .bar-fill.gold { background: linear-gradient(90deg, var(--emerald), var(--accent)); }
+    .eval-note {
+      margin-top: 1.1rem;
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    /* Controls & Cert Grid */
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1.5rem;
+      padding: 0.95rem 1.1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+    .filter-group { display: flex; flex-wrap: wrap; gap: 0.42rem; }
+    .pill {
+      padding: 0.44rem 0.88rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: 0.2s ease;
+    }
+    .pill:hover { color: var(--text); border-color: rgba(148, 163, 184, 0.35); }
+    .pill.active {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(129, 140, 248, 0.22));
+      border-color: var(--border-strong);
+      color: #e0f2fe;
+    }
+    .search-box { display: flex; align-items: center; gap: 0.5rem; flex: 1 1 250px; max-width: 360px; }
+    .search-input, .sem-select {
+      width: 100%;
+      padding: 0.52rem 0.85rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: rgba(2, 6, 23, 0.55);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.86rem;
+      outline: none;
+    }
+    .search-input:focus, .sem-select:focus { border-color: var(--accent); }
+    .sem-select { width: auto; min-width: 112px; cursor: pointer; }
+
+    .cert-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.15rem; }
+    .cert-card {
+      display: flex;
+      flex-direction: column;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease;
+    }
+    .cert-card:hover { transform: translateY(-4px); border-color: var(--border-strong); background: var(--surface-hover); }
+    .cert-badges { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.82rem; }
+    .badge { font-size: 0.72rem; font-weight: 700; padding: 0.22rem 0.6rem; border-radius: 999px; }
+    .badge-org { color: #7dd3fc; background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.3); }
+    .badge-train { color: #c4b5fd; background: rgba(129, 140, 248, 0.14); border: 1px solid rgba(129, 140, 248, 0.3); }
+    .badge-eval { color: #6ee7b7; background: rgba(16, 185, 129, 0.14); border: 1px solid rgba(16, 185, 129, 0.35); }
+    .badge-sem { color: #cbd5e1; background: rgba(148, 163, 184, 0.1); border: 1px solid var(--border); }
+    .cert-card h3 { margin: 0 0 0.28rem; font-size: 1.01rem; line-height: 1.3; }
+    .cert-role { font-size: 0.84rem; font-weight: 600; color: #fcd34d; margin-bottom: 0.42rem; }
+    .cert-issuer { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 0.88rem; }
+    .cert-meta {
+      margin-top: auto;
+      padding-top: 0.82rem;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 0.62rem;
+    }
+    .cert-date-row { display: flex; justify-content: space-between; align-items: center; font-size: 0.78rem; color: var(--text-muted); }
+    .card-actions { display: flex; gap: 0.5rem; }
+    .btn-xs {
+      flex: 1;
+      padding: 0.48rem 0.68rem;
+      border-radius: 9px;
+      font-size: 0.79rem;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: rgba(148, 163, 184, 0.08);
+      transition: 0.2s ease;
+    }
+    .btn-xs:hover { border-color: var(--border-strong); background: rgba(56, 189, 248, 0.14); }
+    .btn-xs.primary { background: rgba(56, 189, 248, 0.16); border-color: rgba(56, 189, 248, 0.38); color: #e0f2fe; }
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 3rem 1rem;
+      color: var(--text-muted);
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+    }
+
+    /* Skills & Education */
+    .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.15rem; margin-bottom: 1.5rem; }
+    .edu-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.15rem; }
+    .skill-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.4rem;
+    }
+    .skill-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 0.9rem;
+      font-size: 1.2rem;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+    }
+    .skill-card h3 { margin: 0 0 0.45rem; font-size: 1.03rem; }
+    .skill-card p { margin: 0 0 0.85rem; font-size: 0.87rem; color: var(--text-muted); }
+
+    /* Contact */
+    .contact-card {
+      background: linear-gradient(135deg, rgba(15, 23, 42, 0.94), rgba(30, 41, 59, 0.72));
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 2.3rem;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 2rem;
+      align-items: center;
+      box-shadow: var(--shadow);
+    }
+    .contact-card h2 {
+      margin: 0 0 0.5rem;
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(1.55rem, 2.8vw, 2.15rem);
+    }
+    .contact-card p { margin: 0 0 1.25rem; color: var(--text-muted); max-width: 52ch; }
+    .contact-list { display: grid; gap: 0.75rem; }
+    .contact-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.9rem 1.1rem;
+      border-radius: 14px;
+      background: rgba(2, 6, 23, 0.45);
+      border: 1px solid var(--border);
+      transition: 0.2s ease;
+    }
+    .contact-item:hover { border-color: var(--border-strong); background: rgba(15, 23, 42, 0.85); transform: translateX(3px); }
+    .contact-item small { display: block; color: var(--text-dim); font-size: 0.75rem; }
+    .contact-item strong { font-size: 0.92rem; color: var(--text); }
+    .contact-arrow { color: var(--accent); font-weight: 700; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.8rem 0 2.5rem;
+      color: var(--text-dim);
+      font-size: 0.83rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    /* Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      background: rgba(2, 6, 23, 0.84);
+      backdrop-filter: blur(8px);
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal {
+      width: min(100%, 940px);
+      max-height: 92vh;
+      overflow-y: auto;
+      background: #0c1222;
+      border: 1px solid var(--border-strong);
+      border-radius: 22px;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.65);
+      display: flex;
+      flex-direction: column;
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      padding: 1.2rem 1.4rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .modal-head h3 { margin: 0; font-size: 1.15rem; }
+    .modal-head p { margin: 0.2rem 0 0; font-size: 0.86rem; color: var(--text-muted); }
+    .modal-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: rgba(148, 163, 184, 0.1);
+      font-size: 1.15rem;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+    .modal-tabs { display: flex; gap: 0.5rem; padding: 0.85rem 1.4rem 0; }
+    .preview-stage {
+      margin: 1rem 1.4rem;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #060913;
+      min-height: 300px;
+      display: grid;
+      place-items: center;
+    }
+    .preview-stage img { max-width: 100%; max-height: 60vh; display: block; object-fit: contain; }
+    .preview-stage iframe { width: 100%; height: 60vh; border: 0; background: #0b1120; }
+    .modal-details { padding: 0 1.4rem 1.3rem; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; font-size: 0.85rem; }
+    .detail-box { background: rgba(15, 23, 42, 0.72); border: 1px solid var(--border); border-radius: 11px; padding: 0.68rem 0.9rem; }
+    .detail-box span { display: block; font-size: 0.73rem; color: var(--text-dim); margin-bottom: 0.14rem; }
+    .modal-foot { display: flex; justify-content: flex-end; gap: 0.65rem; flex-wrap: wrap; padding: 0 1.4rem 1.3rem; }
+
+    /* Reveal & Toast */
+    .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 200;
+      padding: 0.7rem 1rem;
+      border-radius: 12px;
+      background: #0f172a;
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      font-size: 0.85rem;
+      font-weight: 600;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: 0.25s ease;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .hero, .contact-card, .eval-grid { grid-template-columns: 1fr; }
+      .hero { padding-top: 3.3rem; }
+      .profile-card { max-width: 400px; }
+      .stats { grid-template-columns: repeat(2, 1fr); }
+      .cert-grid, .skills-grid { grid-template-columns: repeat(2, 1fr); }
+      .growth-grid, .edu-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 680px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        padding: 0.8rem 1rem 1.2rem;
+        background: rgba(6, 9, 19, 0.96);
+        border-bottom: 1px solid var(--border);
+      }
+      .nav-links.open { display: flex; }
+      .nav-toggle { display: inline-flex; }
+      .cert-grid, .skills-grid, .modal-details { grid-template-columns: 1fr; }
+      .contact-card { padding: 1.6rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-mesh" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="nav-wrap">
+    <div class="container nav">
+      <a href="#beranda" class="brand">
+        <span class="brand-mark">DA</span>
+        <span>Daniel Arrifqi</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi">Menu</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#beranda" class="active">Beranda</a></li>
+        <li><a href="#pengalaman">Pengalaman</a></li>
+        <li><a href="#evaluasi">Kinerja</a></li>
+        <li><a href="#sertifikat">Sertifikat</a></li>
+        <li><a href="#keahlian">Skill &amp; Edu</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="beranda" class="container hero">
+      <div>
+        <div class="eyebrow">
+          <span class="pulse-dot"></span>
+          <span>Mahasiswa Statistika ITS · Semester 5 · Terbuka untuk Magang</span>
+        </div>
+        <h1>
+          Mohammad <span class="grad">Daniel Arrifqi</span>
+        </h1>
+        <p class="hero-sub">
+          Mahasiswa Statistika Institut Teknologi Sepuluh Nopember (ITS) yang adaptif dan kolaboratif,
+          dengan fondasi analisis data (Python, R, Minitab, Excel) serta rekam jejak aktif di organisasi
+          kampus—dari Staff operasional &amp; keamanan hingga <strong>Expert Staff INI LHO ITS! 2026</strong>
+          dan <strong>Staf PSDM-D HIMASTA-ITS 2026</strong>.
+        </p>
+        <div class="hero-actions">
+          <a href="#sertifikat" class="btn btn-primary">Jelajahi 14 Arsip</a>
+          <a href="Cv_Mohammad%20Daniel%20Arrifqi_5003241120%20(1).pdf" target="_blank" rel="noopener" class="btn btn-secondary">Unduh CV (PDF)</a>
+          <a href="https://wa.me/6281249841125" target="_blank" rel="noopener" class="btn btn-wa">WhatsApp</a>
+        </div>
+      </div>
+
+      <aside class="profile-card">
+        <div class="avatar-box">
+          <img
+            src="Sertifikat/Foto Formal.jpeg"
+            alt="Foto formal Mohammad Daniel Arrifqi"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+          />
+          <div class="avatar-fallback">DA</div>
+        </div>
+        <div class="profile-meta">
+          <h2>Mohammad Daniel Arrifqi</h2>
+          <p>S1 Statistika · FSAD · ITS Surabaya (2024 – Sekarang)</p>
+          <div class="chip-row">
+            <span class="chip chip-accent">Data Analysis</span>
+            <span class="chip">Python &amp; R</span>
+            <span class="chip">PSDM-D HIMASTA</span>
+            <span class="chip">Security &amp; Licensing</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Stats -->
+    <div class="container stats reveal">
+      <div class="stat-card">
+        <div class="stat-num">14</div>
+        <div class="stat-label">Sertifikat, SK &amp; Rapor Resmi</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">6</div>
+        <div class="stat-label">Pengalaman Organisasi &amp; Panitia</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">87,27<span>%</span></div>
+        <div class="stat-label">Skor GDS HIMASTA-ITS 2026</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">S1<span>–</span>S5</div>
+        <div class="stat-label">Konsisten Aktif 2024–2026</div>
+      </div>
+    </div>
+
+    <!-- Pengalaman -->
+    <section id="pengalaman" class="container reveal">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Rekam Jejak</div>
+          <h2 class="section-title">Pengalaman Organisasi &amp; Kepanitiaan</h2>
+          <p class="section-desc">
+            Perjalanan aktif sejak semester 1 hingga semester 5 di lingkungan HIMASTA-ITS dan BEM ITS,
+            beserta bukti dokumen resmi yang bisa langsung dibuka.
+          </p>
+        </div>
+      </div>
+
+      <div class="growth-grid">
+        <article class="growth-card">
+          <span class="growth-tag">Progresi Peran</span>
+          <h3>INI LHO ITS! (BEM ITS)</h3>
+          <div class="progression">
+            <span class="prog-step">2025 · Staff Surveyor, Fasilitator &amp; Security</span>
+            <span class="prog-arrow">→</span>
+            <span class="prog-step up">2026 · Expert Staff</span>
+          </div>
+        </article>
+        <article class="growth-card">
+          <span class="growth-tag">Progresi Peran</span>
+          <h3>OKKBK &amp; PSDM-D HIMASTA-ITS</h3>
+          <div class="progression">
+            <span class="prog-step">2024 · Peserta</span>
+            <span class="prog-arrow">→</span>
+            <span class="prog-step">2025 · Panitia</span>
+            <span class="prog-arrow">→</span>
+            <span class="prog-step up">2026 · Staf PSDM-D</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="timeline" id="timelineList"></div>
+    </section>
+
+    <!-- Evaluasi Kinerja S5 -->
+    <section id="evaluasi" class="container reveal">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Evaluasi Resmi · Semester 5</div>
+          <h2 class="section-title">Kinerja Fungsionaris HIMASTA-ITS 2026</h2>
+          <p class="section-desc">
+            Ringkasan hasil peninjauan kinerja resmi oleh Tim Strategy Management Organization (SMO)
+            Kabinet Resonansi Sinergis, periode Februari–Desember 2026 (Staf Departemen PSDM-D).
+          </p>
+        </div>
+      </div>
+
+      <div class="eval-grid">
+        <article class="eval-card">
+          <div class="eval-head">
+            <h3>Grand Design Staf (GDS)</h3>
+            <span class="score-pill">87,27%</span>
+          </div>
+          <div class="bar-list">
+            <div>
+              <div class="bar-row-top"><span>Harmonis (SOB 100%, Respect 100%)</span><span>100,00%</span></div>
+              <div class="bar-track"><div class="bar-fill gold" style="width:100%"></div></div>
+            </div>
+            <div>
+              <div class="bar-row-top"><span>Progresif (Inisiatif 100%, Kontribusi 88,89%)</span><span>85,89%</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width:85.89%"></div></div>
+            </div>
+            <div>
+              <div class="bar-row-top"><span>Profesional (Komitmen, Disiplin, Akuntabilitas 100%)</span><span>85,00%</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width:85%"></div></div>
+            </div>
+            <div>
+              <div class="bar-row-top"><span>Kolaboratif (Kerja Sama 100%)</span><span>80,00%</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width:80%"></div></div>
+            </div>
+          </div>
+          <div class="eval-note">
+            <span>Proker unggulan departemen: <strong>OKKBK (Top 5 HIMASTA-ITS 2026)</strong></span>
+          </div>
+        </article>
+
+        <article class="eval-card">
+          <div class="eval-head">
+            <h3>Penilaian Cross Section</h3>
+            <span class="score-pill">Skala 100</span>
+          </div>
+          <div class="bar-list">
+            <div>
+              <div class="bar-row-top"><span>Komunikasi</span><span>98</span></div>
+              <div class="bar-track"><div class="bar-fill gold" style="width:98%"></div></div>
+            </div>
+            <div>
+              <div class="bar-row-top"><span>Berpikir Kritis &amp; Pengambilan Keputusan</span><span>98</span></div>
+              <div class="bar-track"><div class="bar-fill gold" style="width:98%"></div></div>
+            </div>
+            <div>
+              <div class="bar-row-top"><span>Tanggung Jawab</span><span>95,83</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width:95.83%"></div></div>
+            </div>
+            <div>
+              <div class="bar-row-top"><span>Menghargai Pendapat &amp; Kerja Kolektif</span><span>91,67</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width:91.67%"></div></div>
+            </div>
+            <div>
+              <div class="bar-row-top"><span>Kerja Sama</span><span>86,98</span></div>
+              <div class="bar-track"><div class="bar-fill" style="width:86.98%"></div></div>
+            </div>
+          </div>
+          <div class="eval-note">
+            <span>Diterbitkan Surabaya, 22 Desember 2026</span>
+            <button class="btn-xs primary" style="flex:0 0 auto; padding:0.42rem 0.9rem;" onclick="openModal('psdm-d-2026')">
+              Lihat Rapor &amp; Foto
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Arsip Sertifikat -->
+    <section id="sertifikat" class="container reveal">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Arsip Kredensial</div>
+          <h2 class="section-title">Galeri Sertifikat, SK &amp; Rapor</h2>
+          <p class="section-desc">
+            Cari berdasarkan nama kegiatan, penerbit, atau nomor sertifikat. Klik kartu untuk melihat
+            dokumen resmi maupun foto bukti kegiatannya.
+          </p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="filter-group" id="categoryFilters" role="tablist" aria-label="Filter kategori">
+          <button class="pill active" data-cat="all">Semua (14)</button>
+          <button class="pill" data-cat="organisasi">Organisasi &amp; Panitia (6)</button>
+          <button class="pill" data-cat="pelatihan">Pelatihan &amp; Pengembangan (8)</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" class="search-input" placeholder="Cari kegiatan, penerbit, atau no. sertifikat…" aria-label="Cari sertifikat" />
+          <select id="semFilter" class="sem-select" aria-label="Filter semester">
+            <option value="all">Semua Sem.</option>
+            <option value="S5">S5</option>
+            <option value="S4">S4</option>
+            <option value="S3">S3</option>
+            <option value="S1">S1</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="cert-grid" id="certGrid"></div>
+    </section>
+
+    <!-- Keahlian & Pendidikan -->
+    <section id="keahlian" class="container reveal">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Fondasi Teknis &amp; Akademik</div>
+          <h2 class="section-title">Skill Analisis Data &amp; Pendidikan</h2>
+          <p class="section-desc">
+            Kombinasi kemampuan teknis pengolahan data dari CV dan pengalaman kepemimpinan organisasi.
+          </p>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card">
+          <div class="skill-icon">🐍</div>
+          <h3>Python &amp; R Programming</h3>
+          <p>Pembersihan data, pemodelan statistika, pengolahan data, peramalan (forecasting), serta pelaporan visual.</p>
+          <div class="chip-row">
+            <span class="chip chip-accent">Python</span>
+            <span class="chip chip-accent">R</span>
+            <span class="chip">Forecasting</span>
+            <span class="chip">Visualization</span>
+          </div>
+        </article>
+        <article class="skill-card">
+          <div class="skill-icon">📊</div>
+          <h3>Excel, Minitab &amp; Data Cleaning</h3>
+          <p>Preprocessing dataset mentah, penanganan missing values, uji hipotesis, tabel dan grafik analitik.</p>
+          <div class="chip-row">
+            <span class="chip chip-accent">Minitab</span>
+            <span class="chip chip-accent">Microsoft Excel</span>
+            <span class="chip">Hypothesis Testing</span>
+            <span class="chip">Data Cleaning</span>
+          </div>
+        </article>
+        <article class="skill-card">
+          <div class="skill-icon">🛡️</div>
+          <h3>Operasional &amp; Kepemimpinan</h3>
+          <p>Perizinan, keamanan acara, koordinasi lintas tim, serta pembinaan dan pengembangan mahasiswa baru.</p>
+          <div class="chip-row">
+            <span class="chip">Security &amp; License</span>
+            <span class="chip">PSDM-D</span>
+            <span class="chip">PKTI (2024)</span>
+            <span class="chip">LOT (2026)</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="edu-grid">
+        <article class="skill-card">
+          <div class="section-kicker" style="margin-bottom:0.25rem;">2024 – Sekarang</div>
+          <h3>Institut Teknologi Sepuluh Nopember (ITS)</h3>
+          <p style="margin-bottom:0;">Program Sarjana (S1) — <strong>Departemen Statistika</strong>, Fakultas Sains dan Analitika Data (FSAD), Surabaya.</p>
+        </article>
+        <article class="skill-card">
+          <div class="section-kicker" style="margin-bottom:0.25rem;">2021 – 2024</div>
+          <h3>SMA Progresif Bumi Shalawat</h3>
+          <p style="margin-bottom:0;"><strong>ICP — Science Major</strong> (Program Internasional / Ilmu Pengetahuan Alam).</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Kontak -->
+    <section id="kontak" class="container reveal">
+      <div class="contact-card">
+        <div>
+          <div class="section-kicker">Mari Terhubung</div>
+          <h2>Siap Berdiskusi &amp; Berkolaborasi</h2>
+          <p>
+            Terbuka untuk kesempatan magang analisis data/statistika, kolaborasi proyek,
+            maupun kegiatan organisasi dan kepanitiaan.
+          </p>
+          <div class="hero-actions">
+            <a href="https://wa.me/6281249841125" target="_blank" rel="noopener" class="btn btn-wa">Chat via WhatsApp</a>
+            <a href="Cv_Mohammad%20Daniel%20Arrifqi_5003241120%20(1).pdf" target="_blank" rel="noopener" class="btn btn-primary">Lihat CV (PDF)</a>
+          </div>
+        </div>
+        <div class="contact-list">
+          <a class="contact-item" href="https://wa.me/6281249841125" target="_blank" rel="noopener">
+            <div>
+              <small>WhatsApp</small>
+              <strong>+62 812-4984-1125</strong>
+            </div>
+            <span class="contact-arrow">↗</span>
+          </a>
+          <a class="contact-item" href="mailto:m.daniel.id.bn@gmail.com">
+            <div>
+              <small>Gmail</small>
+              <strong>m.daniel.id.bn@gmail.com</strong>
+            </div>
+            <span class="contact-arrow">↗</span>
+          </a>
+          <a class="contact-item" href="https://www.linkedin.com/in/mohammad-daniel-arrifqi" target="_blank" rel="noopener">
+            <div>
+              <small>LinkedIn</small>
+              <strong>linkedin.com/in/mohammad-daniel-arrifqi</strong>
+            </div>
+            <span class="contact-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <span>© 2026 Mohammad Daniel Arrifqi — Portofolio Kredensial</span>
+    <span>Data terverifikasi dari CV &amp; arsip resmi S1, S3, S4, S5</span>
+  </footer>
+
+  <!-- Modal Pratinjau -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <h3 id="modalTitle">Detail Dokumen</h3>
+          <p id="modalSubtitle"></p>
+        </div>
+        <button class="modal-close" id="modalClose" aria-label="Tutup pratinjau">×</button>
+      </div>
+      <div class="modal-tabs">
+        <button class="pill active" id="tabCert">Dokumen Resmi</button>
+        <button class="pill" id="tabProof">Bukti / Dokumentasi</button>
+      </div>
+      <div class="preview-stage" id="previewStage"></div>
+      <div class="modal-details" id="modalDetails"></div>
+      <div class="modal-foot">
+        <button class="btn btn-secondary" id="modalCopy">Salin Referensi</button>
+        <a class="btn btn-primary" id="modalOpen" href="#" target="_blank" rel="noopener">Buka File Asli</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Disalin ke clipboard</div>
+
+  <script>
+    const certificates = [
+      {
+        id: "psdm-d-2026",
+        title: "PSDM-D HIMASTA-ITS 2026 (Resonansi Sinergis)",
+        role: "Staf Departemen Pengembangan Sumber Daya Mahasiswa Dasar",
+        issuer: "HIMASTA-ITS · Divisi PSDM-D (Kabinet Resonansi Sinergis)",
+        date: "Februari – Desember 2026",
+        number: "Rapor Fungsionaris · GDS 87,27%",
+        semester: "S5",
+        category: "organisasi",
+        featured: true,
+        file: "S5/PSDM-D Himpunan Statistika ITS/MOHAMMAD DANIEL ARRIFQI_RAPOR FUNGSIONARIS HIMASTA-ITS 2026 RESONANSI SINERGIS.pdf",
+        proof: "S5/PSDM-D Himpunan Statistika ITS/Demis_PSDM-D.jpeg",
+        summary: "Mengawal pengembangan kapasitas dan adaptasi mahasiswa baru Statistika ITS. Meraih skor GDS 87,27% (Harmonis 100%, Komitmen/Disiplin/Akuntabilitas 100%) dan Cross Section Komunikasi 98 & Berpikir Kritis 98. Proker OKKBK masuk Top 5 Program Kerja HIMASTA-ITS 2026."
+      },
+      {
+        id: "ilits-2026",
+        title: "INI LHO ITS! 2026",
+        role: "Expert Staff of Surveyor, Fasilitator & Security Subdivision",
+        issuer: "Kementerian Luar Negeri BEM ITS, Surabaya",
+        date: "8–11 Januari 2026",
+        number: "11292/SERTIF/ILITS/BEM-ITS/III/2026",
+        semester: "S4",
+        category: "organisasi",
+        file: "S4/Expert Staff of Ini Lho ITS 2026/Mohammad Daniel Arrifqi (1).pdf",
+        proof: "S4/Expert Staff of Ini Lho ITS 2026/Bukti_Expert Staff Ini Lho ITS 2026.jpeg",
+        summary: "Dipercaya naik peran sebagai Expert Staff pada divisi operasional (subdivisi Surveyor, Fasilitator & Security) dalam agenda pengenalan ITS tingkat nasional."
+      },
+      {
+        id: "prs-2025",
+        title: "Pekan Raya Statistika (PRS) 2025",
+        role: "Staff Licensing and Security",
+        issuer: "HIMASTA-ITS (Departemen Statistika, FSAD ITS)",
+        date: "20 Juni – 5 Oktober 2025",
+        number: "1177/PRS/PRS/HIMASTA-ITS/X/2025",
+        semester: "S3",
+        category: "organisasi",
+        file: "S3/PRS/Mohammad Daniel Arrifqi_STAFF PRS.png",
+        proof: "S3/PRS/PRS.jpeg",
+        summary: "Bertugas pada divisi Logistik (subdivisi Licensing and Security) untuk rangkaian acara utama tahunan Departemen Statistika ITS."
+      },
+      {
+        id: "okkbk-2025",
+        title: "OKKBK 2025",
+        role: "Panitia",
+        issuer: "Departemen PSDM HIMASTA-ITS",
+        date: "7–9 Agustus 2025",
+        number: "2692/OKKBK25/PSDM/HIMASTA-ITS/XII/2025",
+        semester: "S3",
+        category: "organisasi",
+        file: "S3/Panitia OKKBK/10_Mohammad Daniel Arrifqi_Panit OKKBK.pdf",
+        proof: "S3/Panitia OKKBK/OKKBK_Panit.jpeg",
+        summary: "Berperan sebagai panitia Orientasi Keprofesian dan Kompetensi Berbasis Kurikulum (OKKBK) 2025 setelah menjadi peserta pada tahun sebelumnya."
+      },
+      {
+        id: "its-camp-2025",
+        title: "ITS CAMP 2025",
+        role: "Staff Divisi Secure and License",
+        issuer: "Kementerian PSDM BEM ITS",
+        date: "4–7 Agustus 2025",
+        number: "2924/SRTF/ITS CAMP/PSDM/BEM ITS/XII/2025",
+        semester: "S3",
+        category: "organisasi",
+        file: "S3/Panitia ITS Camp/Mohammad Daniel Arrifqi_Staff Divisi Secure and License.png",
+        proof: "S3/Panitia ITS Camp/ITS Camp.jpeg",
+        summary: "Terlibat sebagai Staff Divisi Secure and License (operasional) dalam kegiatan pembinaan skala institut oleh BEM ITS."
+      },
+      {
+        id: "ilits-2025",
+        title: "INI LHO ITS! 2025",
+        role: "Staff of Surveyor, Fasilitator, & Security Subdivision",
+        issuer: "Kementerian Hubungan Luar BEM ITS, Surabaya",
+        date: "18 Januari 2025",
+        number: "223/SRTF/ILITS/HUBLU/BEM ITS/IV/2025",
+        semester: "S1",
+        category: "organisasi",
+        file: "S1/Staff Ini Lho ITS 2025/Sertifikat_Ini Lho ITS 2025.pdf",
+        proof: "S1/Staff Ini Lho ITS 2025/Bukti Kegiatan Ini Lho ITS 2025.jpg",
+        summary: "Pengalaman kepanitiaan tingkat institut sejak semester awal pada divisi operasional (subdivisi Surveyor, Fasilitator, & Security)."
+      },
+      {
+        id: "sia-2025",
+        title: "Statistics in Action (SIA) 2025",
+        role: "Peserta",
+        issuer: "Divisi Professional Statistics HIMASTA-ITS",
+        date: "18 & 30 Agustus 2025",
+        number: "2132/SIA/PST/HIMASTA-ITS/XI/2025",
+        semester: "S3",
+        category: "pelatihan",
+        file: "S3/SIA/Mohammad Daniel Arrifqi_SIA.pdf",
+        proof: "S3/SIA/SS_SIA.png",
+        summary: "Peningkatan wawasan penerapan statistika profesional bersama HIMASTA-ITS."
+      },
+      {
+        id: "btalk-2025",
+        title: "B-TALK 2025",
+        role: "Peserta",
+        issuer: "Departemen KWU HIMASTA-ITS",
+        date: "29 Juni 2025",
+        number: "2229/BTALK/KWU/HIMASTA-ITS/XI/2025",
+        semester: "S3",
+        category: "pelatihan",
+        file: "S3/B-Talk/Mohammad Daniel Arrifqi_B-Talk.jpg",
+        proof: "S3/B-Talk/B-Talk.jpeg",
+        summary: "Forum diskusi dan wawasan kewirausahaan oleh Departemen KWU HIMASTA-ITS."
+      },
+      {
+        id: "lkmm-td-2025",
+        title: "LKMM-TD IX “SUPERNOVA” 2025",
+        role: "Peserta",
+        issuer: "Departemen PSDM HIMASTA-ITS",
+        date: "16–19 & 25 Mei 2025",
+        number: "3109/LKMM-TD/PSDM/HIMASTA-ITS/XII/2025",
+        semester: "S3",
+        category: "pelatihan",
+        file: "S3/Peserta LKMM TD/Mohammad Daniel Arrifqi_TD.pdf",
+        proof: "S3/Peserta LKMM TD/LKMM-TD.jpeg",
+        summary: "Latihan Keterampilan Manajemen Mahasiswa Tingkat Dasar (LKMM-TD) untuk kepemimpinan dan manajemen program."
+      },
+      {
+        id: "lkmm-pratd-2024",
+        title: "LKMM Pra-TD V FSAD ITS “SVARA CITA”",
+        role: "Peserta (Lulus — SK)",
+        issuer: "BEM FSAD ITS & Tim Pemandu Nusantara FSAD ITS",
+        date: "15 Desember 2024 (SK: 6 Jan 2025)",
+        number: "017/TAP/LKMMPRA-TD/BEMFSAD-ITS/I/2025",
+        semester: "S1",
+        category: "pelatihan",
+        file: "S1/LKMM Prea-TD/17 - Surat Ketetapan Kelulusan Peserta LKMM Pra-TD - LKMM Pra-TD-1_compressed.pdf",
+        proof: "S1/LKMM Prea-TD/LKMM PRA-TD.jpg",
+        summary: "Lulus melalui Surat Ketetapan resmi BEM FSAD ITS (Lampiran Departemen Statistika, hal. 17, No. 113)."
+      },
+      {
+        id: "aksi-nirwasita-2024",
+        title: "Aksi Nirwasita 5.0: Symphony of Harmony",
+        role: "Peserta",
+        issuer: "BEM FSAD ITS 2024/2025",
+        date: "Desember 2024",
+        number: "4534/SERTIF/BEMFSAD-ITS/XII/2024",
+        semester: "S1",
+        category: "pelatihan",
+        file: "S1/Peserta Aksi Nirwasita/Mohammad Daniel A.png",
+        proof: "S1/Peserta Aksi Nirwasita/An.jpg",
+        summary: "Kegiatan kolaborasi dan pengenalan Fakultas Sains dan Analitika Data ITS."
+      },
+      {
+        id: "awsc-2024",
+        title: "Achievement Workshop x Starter Club (AWSC)",
+        role: "Peserta",
+        issuer: "Departemen Keilmiahan & Kewirausahaan HIMASTA-ITS",
+        date: "24 November 2024",
+        number: "3284/AW/KEIL/HIMASTA-ITS/XII/2024",
+        semester: "S1",
+        category: "pelatihan",
+        file: "S1/ASWC/AWSC 2024.png",
+        proof: "S1/ASWC/AWSC.png",
+        summary: "Workshop pengembangan prestasi serta pengenalan keilmiahan dan kewirausahaan."
+      },
+      {
+        id: "lkmw-2024",
+        title: "LKMW ITS 2024",
+        role: "Peserta",
+        issuer: "Direktorat Kemahasiswaan & ITS CSEC",
+        date: "16–17 & 23–24 November 2024",
+        number: "4960/IT2.I.3/B/DL.07.00/XII/2024",
+        semester: "S1",
+        category: "pelatihan",
+        file: "S1/Peserta LKMW/Sertifikat - MOHAMMAD DANIEL ARRIFQI.pdf",
+        proof: "S1/Peserta LKMW/LKMW.jpg",
+        summary: "Latihan Keterampilan Mahasiswa Wirausaha (LKMW) Institut Teknologi Sepuluh Nopember."
+      },
+      {
+        id: "okkbk-2024",
+        title: "OKKBK 2024",
+        role: "Peserta",
+        issuer: "Departemen PSDM HIMASTA-ITS",
+        date: "14–17 Agustus 2024",
+        number: "2546/OKKBK24/PSDM/HIMASTA-ITS/XII/2025",
+        semester: "S1",
+        category: "pelatihan",
+        file: "S1/Peserta OKKBK/121_Mohammad Daniel Arrifqi_OKKBK.pdf",
+        proof: "S1/Peserta OKKBK/OKKBK_Peserta.jpeg",
+        summary: "Orientasi Keprofesian dan Kompetensi Berbasis Kurikulum (OKKBK) Departemen Statistika ITS."
+      }
+    ];
+
+    const timelineList = document.getElementById("timelineList");
+    const certGrid = document.getElementById("certGrid");
+    const searchInput = document.getElementById("searchInput");
+    const semFilter = document.getElementById("semFilter");
+    const categoryFilters = document.getElementById("categoryFilters");
+    const toast = document.getElementById("toast");
+
+    let activeCategory = "all";
+    let activeSem = "all";
+    let activeCert = null;
+    let activeTab = "cert";
+
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 2200);
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast("Referensi disalin!"));
+      } else {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        ta.remove();
+        showToast("Referensi disalin!");
+      }
+    }
+
+    function isPdf(path) { return path.toLowerCase().endsWith(".pdf"); }
+    function encodePath(path) { return "Sertifikat/" + path.split("/").map(encodeURIComponent).join("/"); }
+
+    function renderTimeline() {
+      const items = certificates.filter(c => c.category === "organisasi");
+      timelineList.innerHTML = items.map(item => `
+        <article class="tl-item ${item.featured ? "featured" : ""}">
+          <div class="tl-top">
+            <div>
+              <h3 class="tl-role">${item.role}</h3>
+              <div class="tl-org">${item.title} · ${item.issuer}</div>
+            </div>
+            <span class="tl-date">${item.date}</span>
+          </div>
+          <p class="tl-desc">${item.summary}</p>
+          <div class="tl-foot">
+            <span class="cert-code">${item.number}</span>
+            <button class="btn-xs primary" style="flex:0 0 auto; padding:0.45rem 0.9rem;" onclick="openModal('${item.id}')">
+              Lihat Dokumen
+            </button>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function renderGrid() {
+      const q = searchInput.value.trim().toLowerCase();
+      const filtered = certificates.filter(c => {
+        const matchCat = activeCategory === "all" || c.category === activeCategory;
+        const matchSem = activeSem === "all" || c.semester === activeSem;
+        const matchQ = !q || [c.title, c.role, c.issuer, c.number, c.date, c.summary].join(" ").toLowerCase().includes(q);
+        return matchCat && matchSem && matchQ;
+      });
+
+      if (!filtered.length) {
+        certGrid.innerHTML = `<div class="empty-state">Tidak ada arsip yang cocok dengan filter Anda.</div>`;
+        return;
+      }
+
+      certGrid.innerHTML = filtered.map(item => `
+        <article class="cert-card">
+          <div class="cert-badges">
+            <span class="badge ${item.category === "organisasi" ? "badge-org" : "badge-train"}">
+              ${item.featured ? "Organisasi" : item.category === "organisasi" ? "Organisasi" : "Pelatihan"}
+            </span>
+            <span class="badge badge-sem">${item.semester}</span>
+          </div>
+          <h3>${item.title}</h3>
+          <div class="cert-role">${item.role}</div>
+          <div class="cert-issuer">${item.issuer}</div>
+          <div class="cert-meta">
+            <div class="cert-date-row">
+              <span>${item.date}</span>
+              <span>${isPdf(item.file) ? "PDF" : "IMG"}</span>
+            </div>
+            <div class="card-actions">
+              <button class="btn-xs primary" onclick="openModal('${item.id}')">Detail &amp; File</button>
+              <button class="btn-xs" onclick="copyText('${item.number.replace(/'/g, "\\'")}')">Salin No.</button>
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    const modalBackdrop = document.getElementById("modalBackdrop");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalSubtitle = document.getElementById("modalSubtitle");
+    const previewStage = document.getElementById("previewStage");
+    const modalDetails = document.getElementById("modalDetails");
+    const modalOpen = document.getElementById("modalOpen");
+    const modalCopy = document.getElementById("modalCopy");
+    const tabCert = document.getElementById("tabCert");
+    const tabProof = document.getElementById("tabProof");
+
+    function renderPreview() {
+      if (!activeCert) return;
+      const target = activeTab === "cert" ? activeCert.file : activeCert.proof;
+      const url = encodePath(target);
+      tabCert.classList.toggle("active", activeTab === "cert");
+      tabProof.classList.toggle("active", activeTab === "proof");
+      modalOpen.href = url;
+
+      if (isPdf(target)) {
+        previewStage.innerHTML = `<iframe src="${url}" title="Pratinjau ${activeCert.title}"></iframe>`;
+      } else {
+        previewStage.innerHTML = `<img src="${url}" alt="${activeCert.title}" onerror="this.outerHTML='<div style=padding:2rem;color:#94a3b8;text-align:center>File belum ditemukan di lokasi relatif: <code>${target}</code>.<br/>Pastikan <code>index.html</code> berada di folder utama <code>D:\\\\Sertifikat\\\\</code>.</div>'" />`;
+      }
+    }
+
+    function openModal(id) {
+      activeCert = certificates.find(c => c.id === id);
+      if (!activeCert) return;
+      activeTab = "cert";
+      modalTitle.textContent = activeCert.title;
+      modalSubtitle.textContent = activeCert.role;
+      modalDetails.innerHTML = `
+        <div class="detail-box"><span>Penyelenggara / Penerbit</span>${activeCert.issuer}</div>
+        <div class="detail-box"><span>Tanggal / Periode</span>${activeCert.date}</div>
+        <div class="detail-box"><span>Nomor / Referensi</span><code>${activeCert.number}</code></div>
+        <div class="detail-box"><span>Semester</span>${activeCert.semester} · ${activeCert.category === "organisasi" ? "Organisasi & Kepanitiaan" : "Pelatihan & Pengembangan"}</div>
+      `;
+      renderPreview();
+      modalBackdrop.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeModal() {
+      modalBackdrop.classList.remove("open");
+      previewStage.innerHTML = "";
+      document.body.style.overflow = "";
+    }
+
+    tabCert.addEventListener("click", () => { activeTab = "cert"; renderPreview(); });
+    tabProof.addEventListener("click", () => { activeTab = "proof"; renderPreview(); });
+    document.getElementById("modalClose").addEventListener("click", closeModal);
+    modalBackdrop.addEventListener("click", (e) => { if (e.target === modalBackdrop) closeModal(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeModal(); });
+    modalCopy.addEventListener("click", () => { if (activeCert) copyText(activeCert.number); });
+
+    categoryFilters.addEventListener("click", (e) => {
+      const btn = e.target.closest(".pill");
+      if (!btn) return;
+      categoryFilters.querySelectorAll(".pill").forEach(p => p.classList.remove("active"));
+      btn.classList.add("active");
+      activeCategory = btn.dataset.cat;
+      renderGrid();
+    });
+    searchInput.addEventListener("input", renderGrid);
+    semFilter.addEventListener("change", () => { activeSem = semFilter.value; renderGrid(); });
+
+    const navToggle = document.getElementById("navToggle");
+    const navLinks = document.getElementById("navLinks");
+    navToggle.addEventListener("click", () => navLinks.classList.toggle("open"));
+    navLinks.querySelectorAll("a").forEach(a => a.addEventListener("click", () => navLinks.classList.remove("open")));
+
+    const sections = document.querySelectorAll("main section[id]");
+    const navAnchors = document.querySelectorAll(".nav-links a");
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          const id = entry.target.getAttribute("id");
+          if (id) navAnchors.forEach(a => a.classList.toggle("active", a.getAttribute("href") === `#${id}`));
+        }
+      });
+    }, { threshold: 0.14 });
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+    sections.forEach(sec => observer.observe(sec));
+
+    renderTimeline();
+    renderGrid();
+  </script>
+</body>
+</html>

@@ -1360,7 +1360,7 @@
     }
 
     function isPdf(path) { return path.toLowerCase().endsWith(".pdf"); }
-    function encodePath(path) { return path.split("/").map(encodeURIComponent).join("/"); }
+    function encodePath(path) { return "Sertifikat/" + path.split("/").map(encodeURIComponent).join("/"); }
 
     function renderTimeline() {
       const items = certificates.filter(c => c.category === "organisasi");
